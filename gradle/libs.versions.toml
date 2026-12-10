@@ -1,0 +1,94 @@
+[versions]
+compileSdk = "37"
+compileSdkMinor = "2"
+targetSdk = "37"
+minSdk = "24"
+versionCode = "210"
+versionName = "2.3.1"
+
+accompanistPager = "0.36.0"
+agp = "9.5.3"
+coilCompose = "2.7.0"
+adaptive = "1.3.0"
+coilComposeVersion = "3.7.0"
+coilNetworkKtor3 = "3.7.0"
+koinCompose = "4.2.2"
+koinCore = "4.2.2"
+ktorClientCore = "3.6.2"
+ktorClientOkhttp = "3.6.2"
+lifecycleViewmodel = "2.11.1"
+okio = "3.18.2"
+kotlin = "2.5.0"
+kotlinxCoroutinesAndroid = "1.11.0"
+kotlinxSerializationJson = "1.13.0"
+coreKtx = "1.19.1"
+appcompat = "1.8.0"
+circumVersion = "2.1.2"
+googleServices = "4.6.0"
+activityCompose = "1.13.0"
+okhttpBom = "5.5.1"
+retrofitConverter = "1.0.0"
+retrofit2 = "3.0.0"
+zxingAndroidEmbedded = "4.3.0"
+zxingCore = "3.5.4"
+androidxNavigation3 = "1.2.2"
+jetbrainsNavigation3 = "1.2.0"
+androidxLifeCycleNavigation3 = "2.11.0"
+jetbrainsCompose = "1.13.0"
+jetbrainsComposeAdaptiveSuite = "1.13.0"
+
+# Add versions for ads-lib and publishing
+window = "1.5.1"
+mavenPublishVersion = "0.37.0"
+nmcpVersion = "1.6.2"
+multiplatformMarkdownRenderer = "0.46.0"
+multiplatformMarkdownRendererM3 = "0.46.0"
+
+[libraries]
+accompanist-pager = { module = "com.google.accompanist:accompanist-pager", version.ref = "accompanistPager" }
+adaptive = { module = "org.jetbrains.compose.material3.adaptive:adaptive", version.ref = "adaptive" }
+adaptive-layout = { module = "org.jetbrains.compose.material3.adaptive:adaptive-layout", version.ref = "adaptive" }
+adaptive-navigation = { module = "org.jetbrains.compose.material3.adaptive:adaptive-navigation", version.ref = "adaptive" }
+androidx-lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycleViewmodel" }
+androidx-lifecycle-viewmodel-navigation3 = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-navigation3", version.ref = "androidxLifeCycleNavigation3" }
+compose-material3-adaptive-navigation-suite = { module = "org.jetbrains.compose.material3:material3-adaptive-navigation-suite", version.ref = "jetbrainsComposeAdaptiveSuite" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "androidxNavigation3" }
+androidx-navigation3-ui = { module = "org.jetbrains.androidx.navigation3:navigation3-ui", version.ref = "jetbrainsNavigation3" }
+coil-compose = { module = "io.coil-kt:coil-compose", version.ref = "coilCompose" }
+coil-network-ktor3 = { module = "io.coil-kt.coil3:coil-network-ktor3", version.ref = "coilNetworkKtor3" }
+coil3-coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coilComposeVersion" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+koin-compose = { module = "io.insert-koin:koin-compose", version.ref = "koinCompose" }
+koin-core = { module = "io.insert-koin:koin-core", version.ref = "koinCore" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinxCoroutinesAndroid" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+circum = { module = "club.gepetto:circum", version.ref = "circumVersion" }
+ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktorClientCore" }
+ktor-client-darwin = { module = "io.ktor:ktor-client-darwin", version.ref = "ktorClientCore" }
+ktor-client-okhttp = { module = "io.ktor:ktor-client-okhttp", version.ref = "ktorClientOkhttp" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttpBom" }
+okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
+retrofit-converter = { module = "com.jakewharton.retrofit:retrofit2-kotlinx-serialization-converter", version.ref = "retrofitConverter" }
+squareup-retrofit2 = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit2" }
+zxing-android-embedded = { module = "com.journeyapps:zxing-android-embedded", version.ref = "zxingAndroidEmbedded" }
+zxing-core = { module = "com.google.zxing:core", version.ref = "zxingCore" }
+
+# Add library definitions for ads-lib
+androidx-window = { group = "androidx.window", name = "window", version.ref = "window" }
+multiplatform-markdown-renderer = { module = "com.mikepenz:multiplatform-markdown-renderer", version.ref = "multiplatformMarkdownRenderer" }
+multiplatform-markdown-renderer-m3 = { module = "com.mikepenz:multiplatform-markdown-renderer-m3", version.ref = "multiplatformMarkdownRendererM3" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+
+# Add KMP and publishing plugins
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+compose = { id = "org.jetbrains.compose", version.ref = "jetbrainsCompose" }
+maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "mavenPublishVersion" }
+nmcp = { id = "com.gradleup.nmcp", version.ref = "nmcpVersion" }
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
